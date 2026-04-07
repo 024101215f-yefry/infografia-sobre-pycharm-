@@ -1,0 +1,1 @@
+# infografia-sobre-pycharm-
